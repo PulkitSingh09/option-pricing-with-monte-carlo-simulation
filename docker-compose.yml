@@ -1,0 +1,4 @@
+# Docker configuration removed by developer request.
+# The repository no longer includes docker-compose orchestration files.
+# To recreate containers, restore or regenerate a docker-compose.yml and appropriate Dockerfiles.
+
